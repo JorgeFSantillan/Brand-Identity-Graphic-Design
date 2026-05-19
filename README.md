@@ -14,19 +14,8 @@ A brand identity portfolio project developed for a fictional logistics and opera
 ## Design Approach
 The visual direction focuses on structure, visibility, and movement. The identity uses bold typography, strong contrast, and consistent spacing to create a modern and practical brand system.
 
-## Selected Project Pages
-
-### Logo System
-![Logo System](assets/logo-system.png)
-
-### Color Palette
-![Color Palette](assets/color-palette.png)
-
-### Print Applications
-![Print Applications](assets/print-applications.png)
-
-### Digital Applications
-![Digital Applications](assets/digital-applications.png)
+### Preview
+![PDF Preview](Ridgeline-pdf-preview.png)
 
 ## Deliverables
 - Logo and logo variations
@@ -37,4 +26,8 @@ The visual direction focuses on structure, visibility, and movement. The identit
 - Mobile and desktop brand mockups
 
 ## Full Project
+>  Project Note: All visual elements, layouts, mockups, brand assets, and presentation pages shown in the PDF were created by me as part of this portfolio project.
+
+<br>
+
 [View the complete Ridgeline Visual Identity Guide](Document-1_autosave_18_05_2026_17_03.pdf)
